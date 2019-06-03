@@ -1,8 +1,8 @@
 ## 構成
 - Language
-    - Python3.7.2
+    - Python 3.7.2
 - Web Application Framework
-    - responder1.3.0
+    - responder 1.3.0
 - Database
     - ご自由に(onlinejudge開発ではpostgreSQL使います)
 
