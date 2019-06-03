@@ -7,7 +7,11 @@
     - ご自由に(onlinejudge開発ではpostgreSQL使います)
 
 ## 仕様
-タスク登録  
-タスク取得  
-タスク削除  
+タスク登録 POST    /TodoList/new  
+タスク取得 GET     /TodoList  
+タスク削除 DELETE  /TodoList/delete  
 あとは自分なりにいい感じの機能をひとつつけてください  
+
+taskName  string  
+description  string  
+createDate  Datetime "2019/06/03 12:34:56"  
